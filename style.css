@@ -1,0 +1,30 @@
+.container {
+    display: flex;
+    background-color: #0e1730;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+.container2 {
+    display: flex;
+    background-color: #0e1730;
+    justify-content: space-between;
+}
+.containerawal {
+    background-color: #0e1730;
+}
+.box {
+    max-width: 1200px;
+    background-color: #0e1730;
+    text-align: center;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+a {
+    color: white;
+}
+span {
+    color: white;
+}
+body {
+    background-color: #0e1730;
+}
